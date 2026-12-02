@@ -1,0 +1,29 @@
+# Maven
+target/
+*.class
+*.log
+
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# Visual Studio Code
+.vscode/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Archivos sensibles
+.env
+
+# Archivos de entrega
+*.zip
+*.doc
+*.docx
